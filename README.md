@@ -1,6 +1,8 @@
 # Alzheimer’s Diagnosis Classification
 
-A binary classification notebook for CMPE 301 (Data Science). It parses patient records supplied as plain text, joins them with diagnosis labels, and uses a decision tree to predict masked labels.
+This project uses a decision tree to predict missing Alzheimer’s diagnosis labels from tabular data. The notebook parses plain-text records, joins them with known labels, and exports a binary prediction for each masked record.
+
+I built this project for the Data Science course (CMPE 301) in the Computer Engineering program at Istanbul Bilgi University.
 
 ## Workflow
 
@@ -12,7 +14,7 @@ The masked labels were unavailable for evaluation, so the notebook reports predi
 
 ## Data source and input format
 
-The repository includes the two plain-text data files provided for the CMPE 301 Data Science assignment.
+The repository includes the two plain-text data files provided with the course assignment.
 
 | Course file | Contents |
 | --- | --- |
