@@ -12,14 +12,12 @@ The masked labels were unavailable for evaluation, so the notebook reports predi
 
 ## Data source and input format
 
-The notebook uses two plain-text data files provided for the CMPE 301 Data Science assignment.
+The repository includes the two plain-text data files provided for the CMPE 301 Data Science assignment.
 
 | Course file | Contents |
 | --- | --- |
-| `data/all_info.txt` | Patient features, with 33 lines per record. |
-| `data/all_target.txt` | Diagnosis labels by patient ID, including 537 entries marked `MASKED`. |
-
-Reproducing the assignment predictions requires the course files with the original mask.
+| [`data/all_info.txt`](data/all_info.txt) | Patient features, with 33 lines per record. |
+| [`data/all_target.txt`](data/all_target.txt) | Diagnosis labels by patient ID, including 537 entries marked `MASKED`. |
 
 ## Run locally
 
@@ -30,4 +28,4 @@ python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
-Place authorized copies of the course files at `data/all_info.txt` and `data/all_target.txt`. Open `alzheimers_classification.ipynb` and run all cells. The notebook writes `predictions.npy` to the repository root.
+Open `alzheimers_classification.ipynb` and run all cells. The notebook writes `predictions.npy` to the repository root.
