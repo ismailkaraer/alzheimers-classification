@@ -1,0 +1,5 @@
+data/
+predictions.npy
+.ipynb_checkpoints/
+.venv/
+__pycache__/
