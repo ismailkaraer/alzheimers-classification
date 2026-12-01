@@ -12,14 +12,14 @@ The masked labels were unavailable for evaluation, so the notebook reports predi
 
 ## Data source and input format
 
-The notebook uses the CMPE 301 course handout. Its record count and fields match the [Alzheimer’s Disease Dataset on Kaggle](https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset), listed here as a reference.
+The notebook uses two plain-text data files provided for the CMPE 301 Data Science assignment.
 
 | Course file | Contents |
 | --- | --- |
 | `data/all_info.txt` | Patient features, with 33 lines per record. |
 | `data/all_target.txt` | Diagnosis labels by patient ID, including 537 entries marked `MASKED`. |
 
-The Kaggle CSV has a different format. Reproducing the assignment predictions requires the course files and their original mask.
+Reproducing the assignment predictions requires the course files with the original mask.
 
 ## Run locally
 
