@@ -10,6 +10,17 @@ A binary classification notebook for CMPE 301 (Data Science). It parses patient 
 
 The masked labels were unavailable for evaluation, so the notebook reports prediction counts and array dimensions.
 
+## Data source and input format
+
+The notebook uses the CMPE 301 course handout. Its record count and fields match the [Alzheimer’s Disease Dataset on Kaggle](https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset), listed here as a reference.
+
+| Course file | Contents |
+| --- | --- |
+| `data/all_info.txt` | Patient features, with 33 lines per record. |
+| `data/all_target.txt` | Diagnosis labels by patient ID, including 537 entries marked `MASKED`. |
+
+The Kaggle CSV has a different format. Reproducing the assignment predictions requires the course files and their original mask.
+
 ## Run locally
 
 Use Python 3.9 or newer. From the repository root:
@@ -20,5 +31,3 @@ python -m jupyterlab
 ```
 
 Place authorized copies of the course files at `data/all_info.txt` and `data/all_target.txt`. Open `alzheimers_classification.ipynb` and run all cells. The notebook writes `predictions.npy` to the repository root.
-
-This repository contains the notebook and setup files. The course dataset is required to reproduce the original predictions.
